@@ -1,65 +1,69 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <main>
+      <header className="navbar">
+        <ul>
+          <li><a href="#">Store</a></li>
+          <li><a href="#">Mac</a></li>
+          <li><a href="#">iPad</a></li>
+          <li><a href="#">iPhone</a></li>
+          <li><a href="#">Watch</a></li>
+          <li><a href="#">Vision</a></li>
+          <li><a href="#">AirPods</a></li>
+          <li><a href="#">TV & Home</a></li>
+          <li><a href="#">Entertainment</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </header>
+      <section className="hero dark">
+        <h1>iPhone 16 Pro</h1>
+        <p>Titanium. Built for Apple Intelligence.</p>
+        <div className="cta">
+          <a href="#">Learn more &gt;</a>
+          <a href="#">Buy &gt;</a>
+        </div>
+        <img
+          src="https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-9inch-naturaltitanium?wid=2560&hei=1440&fmt=jpeg&qlt=95&.v=1724805596123"
+          alt="iPhone 16 Pro"
+          className="hero-img"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+      </section>
+      <section className="hero light">
+        <h1>iPhone 16</h1>
+        <p>A total powerhouse.</p>
+        <div className="cta dark">
+          <a href="#">Learn more &gt;</a>
+          <a href="#">Buy &gt;</a>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <img
+          src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-9inch-blacktitanium?wid=2560&hei=1440&fmt=jpeg&qlt=95&.v=1724678415512"
+          alt="iPhone 16"
+          className="hero-img"
+        />
+      </section>
+      <section className="grid">
+        <div className="card light">
+          <h2>Apple Watch</h2>
+          <p>Fine-tuned for life.</p>
+          <img
+            src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/45-cell-alum-silver-sport-band-storm-blue-s9?wid=2000&hei=2000&fmt=jpeg&qlt=95&.v=1693325586544"
+            alt="Apple Watch"
+          />
         </div>
-      </main>
-    </div>
+        <div className="card dark">
+          <h2>MacBook Pro</h2>
+          <p>Mind-blowing. Head-turning.</p>
+          <img
+            src="https://tse2.mm.bing.net/th/id/OIP.9vXy5w9KSxfmb_ua-5viaAHaEK?w=321&h=180&c=7&r=0&o=7&dpr=1.2&pid=1.7&rm=3"
+            alt="MacBook Pro"
+          />
+        </div>
+      </section>
+      <footer className="footer">
+        <p>© 2026 Apple Clone — For Educational Purposes Only.</p>
+      </footer>
+
+    </main>
   );
 }
